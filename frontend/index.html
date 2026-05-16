@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quiz App</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <!-- Subject Selection Screen -->
+      <div id="subjectScreen" class="screen">
+        <div class="subject-container">
+          <h1>Quiz Application</h1>
+          <p class="subtitle">Select a subject to start the quiz</p>
+
+          <div id="subjectList" class="subject-list">
+            <!-- Subjects will be loaded here -->
+          </div>
+
+          <div id="selectedSubjectInfo" class="selected-info">
+            <span id="selectedSubjectName"></span>
+            <button id="startQuizBtn" class="btn-primary" onclick="startQuiz()">
+              Start Quiz
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quiz Screen -->
+      <div id="quizScreen" class="screen hidden">
+        <div class="quiz-wrapper">
+          <!-- Left side - Questions -->
+          <div class="quiz-left">
+            <div class="question-header">
+              <span class="question-counter"
+                >Question <span id="qNum">0</span> of
+                <span id="totalQ">0</span></span
+              >
+              <button class="btn-exit" onclick="exitQuiz()">Exit</button>
+            </div>
+
+            <div class="question-box">
+              <h3 id="questionText">Question text here</h3>
+
+              <div class="options-container">
+                <div class="option" onclick="selectOption(0)">
+                  <input type="radio" name="answer" id="opt0" />
+                  <label for="opt0" id="optLabel0"></label>
+                </div>
+                <div class="option" onclick="selectOption(1)">
+                  <input type="radio" name="answer" id="opt1" />
+                  <label for="opt1" id="optLabel1"></label>
+                </div>
+                <div class="option" onclick="selectOption(2)">
+                  <input type="radio" name="answer" id="opt2" />
+                  <label for="opt2" id="optLabel2"></label>
+                </div>
+                <div class="option" onclick="selectOption(3)">
+                  <input type="radio" name="answer" id="opt3" />
+                  <label for="opt3" id="optLabel3"></label>
+                </div>
+              </div>
+            </div>
+
+            <div class="action-buttons">
+              <button class="btn-secondary" onclick="saveAndNext()">
+                Save & Next
+              </button>
+              <button class="btn-secondary" onclick="markReviewNext()">
+                Mark for Review & Next
+              </button>
+              <button class="btn-tertiary" onclick="clearAnswer()">
+                Clear Answer
+              </button>
+              <button class="btn-submit" onclick="submitQuiz()">
+                Submit Quiz
+              </button>
+            </div>
+          </div>
+
+          <!-- Right side - Question Palette -->
+          <div class="quiz-right">
+            <div class="palette-header">
+              <h4>Questions</h4>
+            </div>
+            <div id="questionPalette" class="question-palette">
+              <!-- Question buttons will be added here -->
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scorecard Screen -->
+      <div id="scorecardScreen" class="screen hidden">
+        <div class="scorecard-container">
+          <h2>Quiz Completed!</h2>
+
+          <div class="score-details">
+            <div class="score-item">
+              <span class="score-label">Total Questions</span>
+              <span class="score-value" id="totalQCount">0</span>
+            </div>
+            <div class="score-item">
+              <span class="score-label">Correct Answers</span>
+              <span class="score-value correct" id="correctCount">0</span>
+            </div>
+            <div class="score-item">
+              <span class="score-label">Wrong Answers</span>
+              <span class="score-value wrong" id="wrongCount">0</span>
+            </div>
+          </div>
+
+          <div class="percentage-box">
+            <span class="percentage-label">Percentage</span>
+            <span class="percentage-value" id="percentageValue">0%</span>
+          </div>
+
+          <div class="scorecard-buttons">
+            <button class="btn-primary" onclick="reviewAnswers()">
+              Review Answers
+            </button>
+            <button class="btn-secondary" onclick="retakeQuiz()">
+              Retake Quiz
+            </button>
+            <button class="btn-tertiary" onclick="goHome()">Home</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Review Screen -->
+      <div id="reviewScreen" class="screen hidden">
+        <div class="review-container">
+          <div class="review-header">
+            <h2>Review Answers</h2>
+            <button class="btn-close" onclick="backToScorecard()">×</button>
+          </div>
+
+          <div id="reviewList" class="review-list">
+            <!-- Review items will be added here -->
+          </div>
+
+          <div class="review-buttons">
+            <button class="btn-primary" onclick="backToScorecard()">
+              Back to Scorecard
+            </button>
+            <button class="btn-secondary" onclick="goHome()">Home</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

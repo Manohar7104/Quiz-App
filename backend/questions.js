@@ -1,0 +1,333 @@
+// Question data for all subjects
+const questions = {
+  html: [
+    {
+      id: 1,
+      question: "What does HTML stand for?",
+      options: [
+        "Hyper Text Markup Language",
+        "High Tech Modern Language",
+        "Home Tool Markup Language",
+        "Hyperlinks and Text Markup Language",
+      ],
+      correct: 0,
+    },
+    {
+      id: 2,
+      question: "Which tag is used for the largest heading?",
+      options: ["<h6>", "<h1>", "<head>", "<header>"],
+      correct: 1,
+    },
+    {
+      id: 3,
+      question: "What is the correct HTML element for inserting a line break?",
+      options: ["<break>", "<lb>", "<br>", "<line>"],
+      correct: 2,
+    },
+    {
+      id: 4,
+      question: "Which HTML element is used to define footer content?",
+      options: ["<footer>", "<bottom>", "<end>", "<foot>"],
+      correct: 0,
+    },
+    {
+      id: 5,
+      question: "What does the <head> tag contain?",
+      options: [
+        "Navigation links",
+        "Main content",
+        "Metadata and page title",
+        "Footer information",
+      ],
+      correct: 2,
+    },
+    {
+      id: 6,
+      question: "Which tag is used to create an unordered list?",
+      options: ["<ol>", "<ul>", "<li>", "<list>"],
+      correct: 1,
+    },
+    {
+      id: 7,
+      question: "What is the correct syntax for an image tag?",
+      options: [
+        "<img src='url' alt='text'>",
+        "<image src='url'>",
+        "<img href='url'>",
+        "<picture src='url'>",
+      ],
+      correct: 0,
+    },
+    {
+      id: 8,
+      question: "Which attribute specifies an alternate text for an image?",
+      options: ["title", "alt", "desc", "text"],
+      correct: 1,
+    },
+    {
+      id: 9,
+      question: "What is used to define a hyperlink in HTML?",
+      options: ["<link>", "<a>", "<href>", "<url>"],
+      correct: 1,
+    },
+    {
+      id: 10,
+      question: "Which tag defines a table row?",
+      options: ["<tr>", "<td>", "<table>", "<th>"],
+      correct: 0,
+    },
+  ],
+  css: [
+    {
+      id: 1,
+      question: "What does CSS stand for?",
+      options: [
+        "Cascading Style Sheets",
+        "Computer Style Sheets",
+        "Colorful Style Sheets",
+        "Creative Style Sheets",
+      ],
+      correct: 0,
+    },
+    {
+      id: 2,
+      question: "Which property is used to change background color?",
+      options: ["color", "background-color", "bg-color", "background"],
+      correct: 1,
+    },
+    {
+      id: 3,
+      question: "How do you select an element with id 'header'?",
+      options: ["#header", ".header", "header", "@header"],
+      correct: 0,
+    },
+    {
+      id: 4,
+      question: "Which property controls the size of text?",
+      options: ["text-size", "font-size", "text-style", "size"],
+      correct: 1,
+    },
+    {
+      id: 5,
+      question: "What is the default value of the position property?",
+      options: ["static", "relative", "absolute", "fixed"],
+      correct: 0,
+    },
+    {
+      id: 6,
+      question: "Which property adds space inside an element?",
+      options: ["margin", "padding", "border", "outline"],
+      correct: 1,
+    },
+    {
+      id: 7,
+      question: "How do you make text bold in CSS?",
+      options: [
+        "font-weight: bold",
+        "text-weight: bold",
+        "font: bold",
+        "text-bold: true",
+      ],
+      correct: 0,
+    },
+    {
+      id: 8,
+      question: "Which property is used to center text?",
+      options: [
+        "center-text",
+        "text-align: center",
+        "align: center",
+        "text-center",
+      ],
+      correct: 1,
+    },
+    {
+      id: 9,
+      question: "What does the z-index property control?",
+      options: [
+        "Text size",
+        "Border style",
+        "Stacking order of elements",
+        "Text color",
+      ],
+      correct: 2,
+    },
+    {
+      id: 10,
+      question: "Which display value makes an element inline-block?",
+      options: [
+        "display: inline-block",
+        "display: block",
+        "display: inline",
+        "display: flex",
+      ],
+      correct: 0,
+    },
+  ],
+  javascript: [
+    {
+      id: 1,
+      question: "What is the correct way to declare a variable in JavaScript?",
+      options: ["var x = 5;", "variable x = 5;", "v x = 5;", "x := 5;"],
+      correct: 0,
+    },
+    {
+      id: 2,
+      question: "Which method is used to find an HTML element by id?",
+      options: [
+        "document.getElement('id')",
+        "document.getElementById('id')",
+        "document.find('id')",
+        "getElementById('id')",
+      ],
+      correct: 1,
+    },
+    {
+      id: 3,
+      question: "What will 2 + '2' return in JavaScript?",
+      options: ["4", "'4'", "22", "Error"],
+      correct: 2,
+    },
+    {
+      id: 4,
+      question: "Which is NOT a JavaScript data type?",
+      options: ["String", "Number", "Boolean", "Float"],
+      correct: 3,
+    },
+    {
+      id: 5,
+      question: "How do you write an if statement?",
+      options: [
+        "if (x > 5) { }",
+        "if x > 5 { }",
+        "if: x > 5 { }",
+        "if x > 5 then { }",
+      ],
+      correct: 0,
+    },
+    {
+      id: 6,
+      question: "What does the 'typeof' operator return for an array?",
+      options: ["array", "object", "list", "Array"],
+      correct: 1,
+    },
+    {
+      id: 7,
+      question: "How do you add a comment in JavaScript?",
+      options: ["<!-- comment -->", "// comment", "# comment", "% comment"],
+      correct: 1,
+    },
+    {
+      id: 8,
+      question: "Which method adds an element to the end of an array?",
+      options: ["add()", "append()", "push()", "insert()"],
+      correct: 2,
+    },
+    {
+      id: 9,
+      question: "What is the correct syntax for a function?",
+      options: [
+        "function myFunc() { }",
+        "func myFunc() { }",
+        "function: myFunc() { }",
+        "def myFunc() { }",
+      ],
+      correct: 0,
+    },
+    {
+      id: 10,
+      question: "How do you select all elements with class 'box'?",
+      options: [
+        "document.getElementById('box')",
+        "document.getElementsByClassName('box')",
+        "document.getClass('box')",
+        "document.querySelector('.box')",
+      ],
+      correct: 1,
+    },
+  ],
+  python: [
+    {
+      id: 1,
+      question: "What is the correct syntax to print in Python?",
+      options: [
+        "print('Hello')",
+        "echo 'Hello'",
+        "printf('Hello')",
+        "display('Hello')",
+      ],
+      correct: 0,
+    },
+    {
+      id: 2,
+      question: "How do you create a list in Python?",
+      options: ["list = []", "list = {}", "list = ()", "list = <>"],
+      correct: 0,
+    },
+    {
+      id: 3,
+      question: "What is the correct way to declare a dictionary?",
+      options: ["dict = []", "dict = {}", "dict = ()", "dict = [()]"],
+      correct: 1,
+    },
+    {
+      id: 4,
+      question: "Which keyword is used to create a function?",
+      options: ["function", "func", "def", "define"],
+      correct: 2,
+    },
+    {
+      id: 5,
+      question: "How do you get the length of a string?",
+      options: ["length(str)", "str.length", "len(str)", "size(str)"],
+      correct: 2,
+    },
+    {
+      id: 6,
+      question: "What is the correct way to check if a value exists in a list?",
+      options: [
+        "value in list",
+        "list.contains(value)",
+        "value exists list",
+        "check(value, list)",
+      ],
+      correct: 0,
+    },
+    {
+      id: 7,
+      question: "Which loop is used to iterate through a sequence?",
+      options: ["while loop", "for loop", "foreach loop", "do-while loop"],
+      correct: 1,
+    },
+    {
+      id: 8,
+      question: "What does the 'range()' function return?",
+      options: [
+        "A list of numbers",
+        "A sequence of numbers",
+        "A string",
+        "A dictionary",
+      ],
+      correct: 1,
+    },
+    {
+      id: 9,
+      question: "How do you access the first element of a list?",
+      options: ["list[0]", "list[1]", "list.first()", "list.get(0)"],
+      correct: 0,
+    },
+    {
+      id: 10,
+      question: "What is the correct indentation for Python?",
+      options: [
+        "No indentation needed",
+        "Spaces or tabs for code blocks",
+        "Only curly braces",
+        "Only semicolons",
+      ],
+      correct: 1,
+    },
+  ],
+};
+
+module.exports = questions;
